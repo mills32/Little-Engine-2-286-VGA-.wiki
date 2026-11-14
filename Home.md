@@ -1,4 +1,5 @@
 Welcome to the Little-Engine-2-286-VGA- wiki!
+---------------------------------------------
 
 This is why LT2 (and LT1) is fast, it only updates one column of tiles in the non visible video ram.
 
