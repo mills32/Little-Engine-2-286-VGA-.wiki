@@ -8,7 +8,7 @@ This is why LT2 (and LT1) is fast, it only updates one column of tiles in the no
 Tiles are at another part of non visible video ram, they are transferred using "latch copies", a kind of "proto-blit" function EGA and VGA has, in this mode, only one byte transfer copies 32 bit (8 pixels). 
 
 
-Sprites are drawn in LT2
+Sprites in LT2
 ------------------------
 
 EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour. This gives us free transparency for objects.
