@@ -5,13 +5,13 @@ This is why LT2 (and LT1) is fast, it only updates one column of tiles in the no
 
 ![logo.png](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/0000.gif)  
 
-Tiles are at another part of non visible video ram, they are transfered using "latch copies", a kind of "proto-blit" function EGA and VGA has, in this mode, only one byte transfer copies 32 bit (8 pixels). 
+Tiles are at another part of non visible video ram, they are transferred using "latch copies", a kind of "proto-blit" function EGA and VGA has, in this mode, only one byte transfer copies 32 bit (8 pixels). 
 
 
 Sprites are drawn in LT2
 ------------------------
 
-EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour.
+EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour. This gives us free transparency for objects.
 
 We can only draw monochrome graphics using this, but doing a few passes we can combine several colours and it is still very fast for 286.
 
@@ -28,7 +28,8 @@ The process to draw a moving object to video ram goes like this:
 
 ![menu.png](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprites.gif)
 
-We only need one "out" for the rotate value, and then 3 outs for every colour used, and this is again very fast on 286.
+We only need one "out" for the rotate value, and then 3 outs for every colour used, and this is again very fast on 286, because most of the work is made in hardware.
+
 
 
 
