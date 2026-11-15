@@ -34,7 +34,8 @@ Below you can see the complete process of drawing a sprite, note cpu only has to
 
 ![Sprite1_pasting.gif](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprite1_pasting.gif)
 
-Every colour pass becomes smaller and smaller so the cpu usage is low if you use cartoon style images. For a 386, this is probably so fast it can draw lost of sprites, assuming it is fast enough to restore the background.
+Every colour pass becomes smaller and smaller so the cpu usage is low if you use cartoon style images. For a 386, this is probably so fast it can draw lots of sprites, assuming it is fast enough to restore the background.
+
 
 Restoring sprite background
 ---------------------------
