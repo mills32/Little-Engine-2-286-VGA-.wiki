@@ -30,7 +30,7 @@ The process to draw a moving object to video ram goes like this:
 
 We only need one "out" for the rotate value, and then 3 outs for every colour used, and this is again very fast on 286, because most of the work is made in hardware.
 
-The complete process of drawing a sprite, note cpu only has to copy bytes, and we don't care about any complicated mask or code, just byte copies. If the sprite is compilled like in this engine, cpu only executes "mov word,byte" instructions, using literal numbers with the sprite bytes and the vram pointer.
+Below you can see the complete process of drawing a sprite, note cpu only has to copy bytes, and we don't care about any complicated mask or code, just byte copies. If the sprite is compiled like in this engine, cpu only executes "mov word,byte" instructions, using literal numbers with the sprite bytes and the vram pointer.
 
 ![Sprite1_pasting.gif](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprite1_pasting.gif)
 
