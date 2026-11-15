@@ -3,7 +3,7 @@ Welcome to the Little-Engine-2-286-VGA- wiki!
 
 This is why LT2 (and LT1) is fast, it only updates one column of tiles in the non visible video ram.
 
-![logo.png](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/0000.gif)  
+![0000.gif](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/0000.gif)  
 
 Tiles are at another part of non visible video ram, they are transferred using "latch copies", a kind of "proto-blit" function EGA and VGA has, in this mode, only one byte transfer copies 32 bit (8 pixels). 
 
@@ -26,10 +26,13 @@ The process to draw a moving object to video ram goes like this:
 - Set a right mask, so now the left part of bytes is drawn (without destroying the already pasted right part).
 - Copy sprite bytes for colour 1 again.
 
-![menu.png](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprites.gif)
+![Sprites.gif](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprites.gif)
 
 We only need one "out" for the rotate value, and then 3 outs for every colour used, and this is again very fast on 286, because most of the work is made in hardware.
 
+The complete process of drawing a sprite, note cpu only has to copy bytes, and we don't care about any complicated mask or code, just byte copies. If the sprite is compilled like in this engine, cpu only executes "mov word,byte" instructions, using literal numbers with the sprite bytes and the vram pointer.
+
+![Sprite1_pasting.gif](https://github.com/mills32/Little-Engine-2-286-VGA-/blob/main/WIKI/Sprite1_pasting.gif)
 
 
 
