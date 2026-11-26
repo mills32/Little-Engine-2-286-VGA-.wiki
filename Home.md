@@ -11,7 +11,7 @@ Tiles are at another part of non visible video ram, they are transferred using "
 Sprites in LT2
 ------------------------
 
-EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour. This gives us free transparency for objects.
+EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour. This gives us free transparency for objects. (This is shown in Michael Abrash's graphics programming black book).
 
 We can only draw monochrome graphics using this, it is like some hardware sprites on early computers and consoles, which can only use monochrome objects with transparency, but in the case of EGA/VGA, CPU still has to do some extra work. Doing a few passes we can combine several colours and it is still very fast for 286.
 
