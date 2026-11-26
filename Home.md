@@ -13,7 +13,7 @@ Sprites in LT2
 
 EGA and VGA can paste a byte from ram to video ram in a special way, so that bits containing 0 leave background unchanged (transparent) and bits containing 1 are replaced with one colour. This gives us free transparency for objects.
 
-We can only draw monochrome graphics using this, but doing a few passes we can combine several colours and it is still very fast for 286.
+We can only draw monochrome graphics using this, it is like some hardware sprites on early computers and consoles, which can only use monochrome objects with transparency, but in the case of EGA/VGA, CPU still has to do some extra work. Doing a few passes we can combine several colours and it is still very fast for 286.
 
 Before pasting bytes in video ram, EGA/VGA can rotate them, so we can place the data wherever we want, generating smooth movement not limited to 8 pixel chunks.
 
